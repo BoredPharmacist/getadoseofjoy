@@ -1,0 +1,14 @@
+# Cloudflare Pages reads this file from the build output directory.
+# It replaces the "headers" block that used to live in vercel.json.
+# Rules are cumulative: every matching block is applied, so the site-wide
+# block below and the /assets block both take effect on an asset request.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+
+# Logos and photos are content-addressed by filename. A new photo gets a new
+# name, so a year is safe here and repeat visits cost no bandwidth.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable

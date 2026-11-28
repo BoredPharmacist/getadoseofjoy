@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="A Dose of Joy favicon">
+  <title>A Dose of Joy — favicon</title>
+  <rect width="64" height="64" rx="11" fill="#172F44"/>
+  <path d="M21 45 C19 49 13 50 15 54 C18 61 31 55 41 51 C49 48 55 51 52 55" fill="none" stroke="#3A8882" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 51 L46 49.5" fill="none" stroke="#E55E4D" stroke-width="5.3" stroke-linecap="round"/>
+  <g transform="translate(-19 -11.6) scale(.124)">
+    <path fill="#E55E4D" d="M 308,423 C 300,426 286,438 285,447 C 283,456 294,459 307,464 L 332,474 C 343,478 350,474 351,465 C 352,453 347,439 341,430 Z"/>
+    <path fill="#F6A974" d="M 430,142 C 488,141 533,185 534,247 C 537,326 487,400 423,430 C 380,451 330,447 295,420 C 260,393 250,348 260,303 C 273,241 318,182 370,157 C 389,148 409,143 430,142 Z"/>
+    <path fill="#FFFFFF" d="M 296,280 C 305,235 351,187 400,173 C 409,170 417,171 421,177 C 425,184 420,190 412,193 C 363,210 331,245 317,286 C 314,295 310,301 303,300 C 294,299 292,289 296,280 Z"/>
+  </g>
+</svg>
