@@ -12,3 +12,11 @@
 # name, so a year is safe here and repeat visits cost no bandwidth.
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+
+# styles.css and index.html change together. Without this a returning visitor
+# can get the new HTML against a heuristically cached old stylesheet, which
+# looks broken in ways that are hard to diagnose. A revalidation is a 304 and
+# costs almost nothing. Hashed filenames would be the other fix, but there is
+# no build step here to generate them.
+/styles.css
+  Cache-Control: public, max-age=0, must-revalidate

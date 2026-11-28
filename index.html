@@ -76,6 +76,13 @@
   <symbol id="spark" viewBox="0 0 24 24">
     <path d="M12 1c.6 5.4 4.6 9.4 10 10-5.4.6-9.4 4.6-10 10-.6-5.4-4.6-9.4-10-10C7.4 10.4 11.4 6.4 12 1z" fill="currentColor"/>
   </symbol>
+  <!-- Instagram's own glyph shape, unmodified in form, inheriting currentColor
+       so it sits in the brand palette rather than importing their gradient. -->
+  <symbol id="ig" viewBox="0 0 24 24">
+    <path d="M7.6 2.9h8.8a4.7 4.7 0 0 1 4.7 4.7v8.8a4.7 4.7 0 0 1-4.7 4.7H7.6a4.7 4.7 0 0 1-4.7-4.7V7.6a4.7 4.7 0 0 1 4.7-4.7Z" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <circle cx="12" cy="12" r="4.05" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <circle cx="17.2" cy="6.8" r="1.25" fill="currentColor"/>
+  </symbol>
 </svg>
 
 <header class="nav" id="top">
@@ -91,6 +98,9 @@
       <a href="#process">How It Works</a>
       <a href="#about">About</a>
     </nav>
+    <a class="ig-btn nav-cta" href="https://instagram.com/getadoseofjoy" target="_blank" rel="noopener" aria-label="A Dose of Joy on Instagram">
+      <svg aria-hidden="true"><use href="#ig"></use></svg>
+    </a>
     <a class="btn btn-primary btn-sm nav-cta" href="#inquire">Start Planning</a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
       <span></span><span></span><span></span>
@@ -101,6 +111,9 @@
     <a href="#work">Our Work</a>
     <a href="#process">How It Works</a>
     <a href="#about">About</a>
+    <a href="https://instagram.com/getadoseofjoy" target="_blank" rel="noopener" class="ig-inline">
+      <svg aria-hidden="true"><use href="#ig"></use></svg>@getadoseofjoy
+    </a>
     <a href="#inquire" class="mobile-cta">Start Planning</a>
   </div>
 </header>
@@ -350,7 +363,7 @@
         </figure>
       </div>
 
-      <p class="folio-note">More of the work, as it happens, on Instagram at <a href="https://instagram.com/getadoseofjoy" target="_blank" rel="noopener">@getadoseofjoy</a>.</p>
+      <p class="folio-note">More of the work, as it happens, on Instagram at <a class="ig-inline" href="https://instagram.com/getadoseofjoy" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ig"></use></svg>@getadoseofjoy</a>.</p>
     </div>
   </section>
 
@@ -518,7 +531,7 @@
           </label>
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
           <button class="btn btn-primary btn-wide" type="submit">Send my inquiry</button>
-          <p class="form-alt">Prefer to message? Find us on Instagram at <a href="https://instagram.com/getadoseofjoy" target="_blank" rel="noopener">@getadoseofjoy</a>.</p>
+          <p class="form-alt">Prefer to message? Find us on Instagram at <a class="ig-inline" href="https://instagram.com/getadoseofjoy" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ig"></use></svg>@getadoseofjoy</a>.</p>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -545,7 +558,7 @@
     </div>
     <div class="footer-col">
       <h4>Find us</h4>
-      <a href="https://instagram.com/getadoseofjoy" target="_blank" rel="noopener">@getadoseofjoy</a>
+      <a class="footer-ig" href="https://instagram.com/getadoseofjoy" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ig"></use></svg>@getadoseofjoy</a>
       <a href="#inquire">Start Planning</a>
       <p class="footer-loc">Bartlett, Illinois<br>Serving Chicagoland</p>
     </div>
